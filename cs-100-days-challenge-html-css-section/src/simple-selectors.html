@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /* element selectors */
+        p{
+            font-size: 24px;
+        }
+        h5{
+            font-size: 32px;
+        }
+
+        /* class selectors (for elements having the same class name*/
+        .same-color{
+            color:red;
+        }
+
+        /* id selectors */
+        #unique-font{
+            font-family: Arial, sans-serif;
+        }
+
+        /*Group Selectors*/
+        p,h5,h4{
+            font-style: italic;
+        }
+
+        /*specific element selectors*/
+        h4.same-style#four{     /*more specific*/
+            color:aqua;
+        }
+        .same-color,.same-style{
+            text-decoration: line-through;
+        }
+        .same-style#four{       /*specific*/
+            color: magenta;
+        }
+        #four{
+            color:blue;
+        }
+
+        /*Universal Selectors(global)*/
+        *{  /* to cancel default setting */
+            margin:0;
+            padding:0;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <p id="one" class="same-color">Lorem ipsum dolor sit amet.</p>
+    <h5 id="two" class="same-color">Lorem ipsum dolor sit amet.</h5>
+    <h5 class="same-color" id="unique-font">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi, voluptate.</h5>
+
+    <h4 id="three" class="same-style">Lorem ipsum dolor sit amet.</h4>
+    <h4 id="four" class="same-style">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi, voluptate.</h4>
+
+    <a href="#">This is a link.</a>
+</body>
+</html>

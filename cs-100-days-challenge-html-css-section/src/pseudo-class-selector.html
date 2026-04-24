@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        /*for user advance*/
+        .pseudo{
+            width:200px;
+            height:200px;
+            background-color:red;
+        }
+        .pseudo:hover{
+            background-color: blue;
+        }
+        section .first:first-child{
+            color:magenta;
+        }
+        div .last:last-child{
+            color:aqua;
+        }
+        .box{
+            width:100%;
+            height:100vh;
+
+        }
+        .box:nth-child(even){
+            background-color: chocolate;
+        }
+        .box:nth-child(odd){
+            background-color:darkcyan;
+        }
+    </style>
+</head>
+<body>
+    <div class="pseudo"></div>
+    <br><br>
+
+<!--    p.first>lorem5-->
+    <div>
+        <p class="first">Lorem ipsum dolor sit amet.</p>
+        <p class="first">Culpa dolores repellendus voluptatibus voluptatum!</p>
+        <p class="first">Aliquid deleniti eos fuga rem!</p>
+        <p class="first">Adipisci dolorum laborum molestias vitae!</p>
+    </div>
+
+    <section>
+        <p class="first">Lorem ipsum dolor sit amet.</p>
+        <p class="first">Culpa dolores repellendus voluptatibus voluptatum!</p>
+        <p class="first">Aliquid deleniti eos fuga rem!</p>
+        <p class="first">Adipisci dolorum laborum molestias vitae!</p>
+    </section>
+
+    <br><br><br>
+
+    <div>
+        <p class="last">Lorem ipsum dolor sit amet.</p>
+        <p class="last">Culpa dolores repellendus voluptatibus voluptatum!</p>
+        <p class="last">Aliquid deleniti eos fuga rem!</p>
+        <p class="last">Adipisci dolorum laborum molestias vitae!</p>
+    </div>
+    <section>
+        <p class="last">Lorem ipsum dolor sit amet.</p>
+        <p class="last">Culpa dolores repellendus voluptatibus voluptatum!</p>
+        <p class="last">Aliquid deleniti eos fuga rem!</p>
+        <p class="last">Adipisci dolorum laborum molestias vitae!</p>
+    </section>
+
+<!--    div.box#block$*8-->
+
+    <div class="box" id="block1"></div>
+    <div class="box" id="block2"></div>
+    <div class="box" id="block3"></div>
+    <div class="box" id="block4"></div>
+    <div class="box" id="block5"></div>
+    <div class="box" id="block6"></div>
+    <div class="box" id="block7"></div>
+    <div class="box" id="block8"></div>
+
+</body>
+</html>

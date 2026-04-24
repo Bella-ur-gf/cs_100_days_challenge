@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /*for one element(UI)*/
+        p::first-line{
+            color:red;
+        }
+        #letter::first-letter{
+            font-size:32px;
+            color:blue;
+        }
+        h1::before{
+            content: 'CodeWall ';
+        }
+        h2::after{
+            content: ' CodeWall';
+        }
+        ::marker{   /* for sign front of list*/
+            color:blue;
+        }
+
+        /*text selection with mouse*/
+        #select::selection{
+            color:violet;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab accusamus ad doloribus, et eum eveniet facere ipsum
+  labore laboriosam laudantium maiores maxime minima, perspiciatis recusandae sequi sit sunt tempore vitae voluptatem
+  voluptates. Consequatur delectus deleniti dicta molestias nisi, quisquam voluptatum. Ipsum maiores qui quibusdam!
+  Accusantium error est necessitatibus quasi sunt?</p>
+
+<p id="letter">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab accusamus ad doloribus, et eum eveniet facere ipsum</p>
+
+<h1>Lorem ipsum dolor sit amet.</h1>
+<h2>Lorem ipsum dolor sit amet.</h2>
+
+<ul type="square">
+    <li>Lorem ipsum dolor.</li>
+    <li>Dolor, nam, temporibus!</li>
+    <li>Eos, inventore, iure.</li>
+</ul>
+
+<ol type="A" start="2">
+    <li>Lorem ipsum dolor.</li>
+    <li>Dolor, nam, temporibus!</li>
+    <li>Eos, inventore, iure.</li>
+</ol>
+
+<p id="select">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab accusamus ad doloribus, et eum eveniet facere ipsum
+    labore laboriosam laudantium maiores maxime minima, perspiciatis recusandae sequi sit sunt tempore vitae voluptatem
+    voluptates. Consequatur delectus deleniti dicta molestias nisi, quisquam voluptatum. Ipsum maiores qui quibusdam!
+    Accusantium error est necessitatibus quasi sunt?</p>
+</body>
+</html>

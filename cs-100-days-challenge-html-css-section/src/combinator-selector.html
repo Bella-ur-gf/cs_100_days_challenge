@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        /*Descendant*/
+        div p{
+            color:red;
+        }
+
+        /*Child Selector (only child)*/
+        div>p{
+            font-size: 20px;
+            text-decoration: underline;
+        }
+
+        /*Next Siblings (next one)*/
+        h3+p{
+            text-decoration: line-through;
+        }
+
+        /*Subsequent Siblings(all siblings)*/
+        h2~p{
+            font-family: Arial, Helvetica, sans-serif;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h3>Lorem ipsum dolor sit amet.</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Ducimus ipsum laborum sit ut.</p>
+        <p>Eius expedita ipsam repellendus sapiente.</p>
+        <p>Autem cum dolorum nostrum quia.</p>
+        <section>
+            <h2>Lorem ipsum dolor sit amet.</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <p>Placeat repellendus, totam. Fuga, unde!</p>
+            <p>Dignissimos inventore magni ratione similique!</p>
+        </section>
+        <section>
+            <h1>Lorem ipsum dolor.</h1>
+            <p>Lorem ipsum dolor.</p>
+            <p>Cum inventore, maxime?</p>
+            <p>Dolore neque, vitae.</p>
+            <p>Autem, consectetur, quae.</p>
+        </section>
+    </div>
+
+    <section>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque, quo?</p>
+    </section>
+</body>
+</html>
