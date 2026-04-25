@@ -1,0 +1,8 @@
+total 0
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file1.txt
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file2.txt
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file3.txt
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file4.java
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file5.html
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 04:34 ls_file6.kt
+-rw-rw-r-- 1 vboxuser vboxuser 0 Nov 15 09:38 ls_file7_out.txt

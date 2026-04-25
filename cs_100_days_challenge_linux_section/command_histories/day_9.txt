@@ -1,0 +1,294 @@
+    1  date
+    2  ls
+    3  pwd
+    4  ls D
+    5  ls Desktop/
+    6  ls Document
+    7  ls Documents
+    8  ls Desktop/
+    9  ls /home/vboxuser/Desktp
+   10  ls /home/vboxuser/Desktop
+   11  ls /
+   12  ls ~
+   13  cd /
+   14  ls
+   15  cd ~
+   16  ls
+   17  clear
+   18  cd Desktop
+   19  ls
+   20  ls ..
+   21  mkdir ls_folder
+   22  cd ls_folder
+   23  clear
+   24  cd
+   25  cd cs_100_days_challenge
+   26  cd Desktop/cs_100_days_challenge
+   27  mkdir ls_folder
+   28  cd ls_folder
+   29  cd ~
+   30  cd Desktop
+   31  touch cs_100_days_challenge
+   32  touch cs_100_days_challenge.txt
+   33  cd cs_100_days_challenge/ls_folder
+   34  ls ../..
+   35  clear
+   36  ls -l
+   37  cd ~
+   38  ls -l
+   39  ls -a
+   40  ls -al
+   41  clear
+   42  ls -ls
+   43  ls -lS
+   44  ls -lS /
+   45  ls -l /
+   46  ls -ls /
+   47  clear
+   48  ls -lS /
+   49  ls -l /
+   50  ls Documents/*.txt
+   51  clear
+   52  ls Desktop/
+   53  cd Desktop
+   54  cd cs_100_days_challenge
+   55  cd ls_folder
+   56  touch ls_file1.txt ls_file2.txt ls_file3.txt ls_file4.java ls_file5_html ls_file6.kt
+   57  ls
+   58  cd ~
+   59  ls Desktop/cs_100_days_challenge/ls_foler/*.txt
+   60  ls Desktop/cs_100_days_challenge/ls_folder/*.txt
+   61  cd Desktop/cs_100_days_challenge/ls_folder
+   62  ls *.txt
+   63  clear
+   64  ls -l /
+   65  ls -lh /
+   66  ls -lt /
+   67  history
+   68  cd ~
+   69  history
+   70  touch ls_file_day6.txt
+   71  date > ls_file_day6.txt
+   72  cat ls_file_day6.txt
+   73  history >> file_day6.txt
+   74  history >> ls_file_day6.txt
+   75  cat ls_file_day6.txt 
+   76  clear
+   77  cd `
+   78  cd ~
+   79  er
+   80  clear
+   81  `
+   82  cd ~
+   83  ls -l
+   84  cd Desktop/
+   85  ls -l
+   86  cd cs_100_days_challenge
+   87  ls -l
+   88  cd ls_folder/
+   89  ls -l
+   90  cd folder1
+   91  ls
+   92  cd ..
+   93  ls -l >> ls_file_day6.txt 
+   94  cat ls_file_day6.txt 
+   95  ls -l
+   96  cat ls_file_day6.txt
+   97  cd Desktop/cs_100_days_challenge/ls_folder/
+   98  ls
+   99  ls -lS > ls_file7_out.txt
+  100  cat ls_file7_out.txt 
+  101  ls > ls_file8_out.txt
+  102  ls ls_file8_out.txt 
+  103  cat ls_file8_out.txt
+  104  cd ~
+  105  cd Desktop/
+  106  ls
+  107  ls -d */
+  108  cd cs_100_days_challenge/ls_folder/
+  109  mkdir folder(1,2)
+  110  mkdir folder{1,2}
+  111  ls
+  112  clear
+  113  mkdir folder{3,4}
+  114  ls
+  115  ls -d folder{1,2}
+  116  man ls
+  117  cd
+  118  cd -
+  119  cd /home/vboxuser/
+  120  pwd
+  121  cd /
+  122  cd ~
+  123  cd -
+  124  cd ~
+  125  cd Desktop/cs_100_days_challenge/ls_folder/
+  126  cd ..
+  127  cd -
+  128  cd ls_folder/
+  129  cd ../..
+  130  cd cs_100_days_challenge/ls_folder/
+  131  cd ../..
+  132  cd /home/vboxuser/Desktop/cs_100_days_challenge/
+  133  mkdir cd_folder
+  134  cd cd_folder/
+  135  ls
+  136  cd My Folder
+  137  cd 'My Folder'
+  138  cd ..
+  139  cd My\Folder
+  140  cd My\Folder/
+  141  cd My\ Folder/
+  142  clear
+  143  cd../..
+  144  cd ../..
+  145  mkdir cat_folder
+  146  cd cat_folder
+  147  cat
+  148  touch cat_file1.txt cat_file2.txt
+  149  date > cat_file1.txt
+  150  cat cat_file1.txt
+  151  pwd cat_file2.txt
+  152  cat cat_file2.txt
+  153  pwd > cat_file2.txt
+  154  cat cat_file2.txt
+  155  history
+  156  cat cat_file1.txt cat_file2.txt
+  157  touch cat_file4.txt
+  158  cat cat_file4.txt
+  159  cat -b cat_file4.txt
+  160  cat -a cat_file4.txt
+  161  cat -n cat_file4.txt
+  162  cat -s cat_file4.txt
+  163  history
+  164  cat -E cat_file4.txt
+  165  clear
+  166  history
+  167  touch cat_file5_combined.txt
+  168  cat cat_file5_combined.txt 
+  169  cat cat_file1.txt cat_file2.txt cat_file4.txt
+  170  cat cat_file1.txt cat_file4.txt > cat_file5_combined.txt 
+  171  cat cat_file5_combined.txt 
+  172  cat cat_file2.txt
+  173  cd Desktop/cs_100_days_challenge/command_histories/
+  174  touch day_7.txt
+  175  history
+  176  history > day_7.txt
+  177  cat day_7.txt
+  178  date >> day_7.txt
+  179  cd ../..
+  180  history
+  181  cd cs_100_days_challenge/ls_folder/
+  182  history
+  183  cd Desktop/cs_100_days_challenge/cat_folder
+  184  cat cat_file5_combined.txt
+  185  cat cat_file2.txt
+  186  cat cat_file2.txt > cat_file5.combined.txt
+  187  cat cat_file5_combined.txt
+  188  cat cat_file2.txt > cat_file5_combined.txt
+  189  cat cat_file5_combined.txt
+  190  cat cat_file1.txt cat_file4.txt > cat_file5_combined.txt
+  191  cat cat_file5_combined.txt
+  192  cat cat_file2.txt >> cat_file5_combined.txt 
+  193  cat cat_file5_combined.txt
+  194  cat cat_file5_combined.txt  > cat_file6_new.txt
+  195  cat cat_file6_new.txt 
+  196  cat > test.txt
+  197  history
+  198  cd ..
+  199  mkdir command_histories
+  200  touch day_7.txt
+  201  history
+  202  history > day_7.txt
+  203  cat dat_7.txt
+  204  cat day_7.txt
+  205  date >> day_7.txt
+  206  cat day_7.txt
+  207  cd Desktop/cs_100_days_challenge/
+  208  mkdir mkdir_folder
+  209  cd mkdir_folder/
+  210  mkdir 'My Languages'
+  211  mkdir "My Projects"
+  212  mkdir Linux\ Tutorials
+  213  ls
+  214  mkdir 'My Labs' 'My Notes'
+  215  ls
+  216  mkdir Linux\ Tutorials/chapter1
+  217  ls Linux\ Tutorials
+  218  mkdir Linux\ Tutorials/chapter2
+  219  ls Linux\ Tutorials
+  220  ls Linux\ Tutorials/chatper{3,4,5}
+  221  mkdir Linux\ Tutorials/chatper{3,4,5}
+  222  ls Linux\ Tutorials
+  223  mkdir Linux\ Tutorials/{notes, commands}
+  224  ls Linux\ Tutorials/
+  225  ls Linux\ Tutorials/{notes,commands}
+  226  mkdir Linux\ Tutorials/{notes,commands}
+  227  ls Linux\ Tutorials/
+  228  ls
+  229  mkdir Java\ Tutorials
+  230  mkdir Java\ Tutorials/chapter{1,2}
+  231  mkdir -p Java\ Tutorials/chapter{1,2,3}
+  232  ls Java\ Tutorials/
+  233  mkdir -pv React\ Project/{src,components,nodes}
+  234  history
+  235  cd ..
+  236  touch command_histories/day_8.txt
+  237  ls command_histories/day_8.txt
+  238  ls command_histories/
+  239  history
+  240  history > command_histories/day_8.txt
+  241  cat command_histories/day_8.txt
+  242  date >> command_histories/day_8.txt
+  243  cat command_histories/day_8.txt
+  244  clear
+  245  mkdir delete_folder
+  246  ls
+  247  rmdir delete_folder/
+  248  ls
+  249  mkdir folder{1,2}
+  250  mkdir java/kotlin/javascript/python/
+  251  mkdir java/ kotlin/ javascript/ python/
+  252  ls
+  253  rmdir folder{1,2}
+  254  ls
+  255  rmdir java/ kotlin/ javascript/ python/
+  256  ls
+  257  mkdir english/ japanese/ thai/
+  258  ls
+  259  touch english/chapter1/lesson1.txt
+  260  mkdir -p  english/chapter1/lesson1.txt
+  261  ls english/
+  262  ls english/chapter1/
+  263  rmdir english/ japanese// thai//
+  264  mkdir -p japanese/chapter1
+  265  ls
+  266  ls japanese/
+  267  rmdir japanese/
+  268  rm -r english/
+  269  ls
+  270  clear
+  271  mkdir languages/
+  272  mkdir languages/english/chapter1
+  273  mkdir -p  languages/english/chapter1
+  274  ls -R languages/
+  275  rmdir languages/english/chapter1/
+  276  ls
+  277  ls -R
+  278  mkdir languages/english/vocab
+  279  rmdir -p languages/english//vocab/
+  280  ls
+  281  mkdir languages/english/vocab
+  282  rmdir -p languages/english//vocab/
+  283  mkdir -p  languages/english/chapter1
+  284  ls
+  285  rmdir -pv languages/english/chapter1/
+  286  cd
+  287  cd Desktop/
+  288  ls
+  289  cd cs_100_days_challenge/
+  290  cd command_histories/
+  291  touch day_9.txt
+  292  history
+  293  history > day_9.txt
+Tue Nov 18 11:24:16 AM +0630 2025

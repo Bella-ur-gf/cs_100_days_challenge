@@ -1,0 +1,90 @@
+Sat Nov 15 09:51:01 AM UTC 2025
+    1  date
+    2  ls
+    3  pwd
+    4  ls D
+    5  ls Desktop/
+    6  ls Document
+    7  ls Documents
+    8  ls Desktop/
+    9  ls /home/vboxuser/Desktp
+   10  ls /home/vboxuser/Desktop
+   11  ls /
+   12  ls ~
+   13  cd /
+   14  ls
+   15  cd ~
+   16  ls
+   17  clear
+   18  cd Desktop
+   19  ls
+   20  ls ..
+   21  mkdir ls_folder
+   22  cd ls_folder
+   23  clear
+   24  cd
+   25  cd cs_100_days_challenge
+   26  cd Desktop/cs_100_days_challenge
+   27  mkdir ls_folder
+   28  cd ls_folder
+   29  cd ~
+   30  cd Desktop
+   31  touch cs_100_days_challenge
+   32  touch cs_100_days_challenge.txt
+   33  cd cs_100_days_challenge/ls_folder
+   34  ls ../..
+   35  clear
+   36  ls -l
+   37  cd ~
+   38  ls -l
+   39  ls -a
+   40  ls -al
+   41  clear
+   42  ls -ls
+   43  ls -lS
+   44  ls -lS /
+   45  ls -l /
+   46  ls -ls /
+   47  clear
+   48  ls -lS /
+   49  ls -l /
+   50  ls Documents/*.txt
+   51  clear
+   52  ls Desktop/
+   53  cd Desktop
+   54  cd cs_100_days_challenge
+   55  cd ls_folder
+   56  touch ls_file1.txt ls_file2.txt ls_file3.txt ls_file4.java ls_file5_html ls_file6.kt
+   57  ls
+   58  cd ~
+   59  ls Desktop/cs_100_days_challenge/ls_foler/*.txt
+   60  ls Desktop/cs_100_days_challenge/ls_folder/*.txt
+   61  cd Desktop/cs_100_days_challenge/ls_folder
+   62  ls *.txt
+   63  clear
+   64  ls -l /
+   65  ls -lh /
+   66  ls -lt /
+   67  history
+   68  cd ~
+   69  history
+   70  touch ls_file_day6.txt
+   71  date > ls_file_day6.txt
+   72  cat ls_file_day6.txt
+   73  history >> file_day6.txt
+   74  history >> ls_file_day6.txt
+total 32
+-rw-rw-r-- 1 vboxuser vboxuser 1504 Nov 15 09:51 file_day6.txt
+drwxrwxr-x 2 vboxuser vboxuser 4096 Nov 15 09:45 folder1
+drwxrwxr-x 2 vboxuser vboxuser 4096 Nov 15 09:45 folder2
+drwxrwxr-x 2 vboxuser vboxuser 4096 Nov 15 09:46 folder3
+drwxrwxr-x 2 vboxuser vboxuser 4096 Nov 15 09:46 folder4
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file1.txt
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file2.txt
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file3.txt
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file4.java
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file5.html
+-rw-rw-r-- 1 vboxuser vboxuser    0 Nov 15 04:34 ls_file6.kt
+-rw-rw-r-- 1 vboxuser vboxuser  426 Nov 15 09:38 ls_file7_out.txt
+-rw-rw-r-- 1 vboxuser vboxuser  113 Nov 15 09:39 ls_file8_out.txt
+-rw-rw-r-- 1 vboxuser vboxuser 1571 Nov 15 09:52 ls_file_day6.txt
